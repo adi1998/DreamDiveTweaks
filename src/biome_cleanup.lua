@@ -89,6 +89,7 @@ local function writeEntryHelper(root, pathArray, key, value)
 end
 
 function mod.CleanupBiomeVisit(roomSet)
+    print("cleaning up biome visit for", roomSet)
     local eraseEncounterFromLookups = {
         "EncountersOccurredCache",
         "EncountersCompletedCache",

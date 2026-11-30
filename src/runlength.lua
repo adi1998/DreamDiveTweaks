@@ -497,17 +497,15 @@ if modutil.mod.Path.Get("TraitData.SpellTalentKeepsake.AcquireFunctionArgs.Alter
 end
 
 modutil.mod.Path.Wrap("StartRoom", function (base, currentRun, currentRoom)
-    return ( function (returnval)
-        if currentRoom.BiomeStartRoom and currentRun[_PLUGIN.guid .. "TriggerKeepsakeAcquireSpellDropInIntro"] and game.HeroHasTrait("SpellTalentKeepsake") then
-            local trait = game.GetHeroTrait("SpellTalentKeepsake")
-            trait.AcquireFunctionArgs = game.DeepCopyTable(trait.AcquireFunctionArgs) or {}
-            trait.AcquireFunctionArgs[_PLUGIN.guid .. "SkipAddTalentPoints"] = true
-            game.KeepsakeAcquireSpellDrop(trait.AcquireFunctionArgs, trait)
-            print("resetting TriggerKeepsakeAcquireSpellDropInIntro")
-            currentRun[_PLUGIN.guid .. "TriggerKeepsakeAcquireSpellDropInIntro"] = nil
-        end
-        return returnval
-    end )( base(currentRun, currentRoom) )
+    if currentRoom.BiomeStartRoom and currentRun[_PLUGIN.guid .. "TriggerKeepsakeAcquireSpellDropInIntro"] and game.HeroHasTrait("SpellTalentKeepsake") then
+        local trait = game.GetHeroTrait("SpellTalentKeepsake")
+        trait.AcquireFunctionArgs = game.DeepCopyTable(trait.AcquireFunctionArgs) or {}
+        trait.AcquireFunctionArgs[_PLUGIN.guid .. "SkipAddTalentPoints"] = true
+        game.KeepsakeAcquireSpellDrop(trait.AcquireFunctionArgs, trait)
+        print("resetting TriggerKeepsakeAcquireSpellDropInIntro")
+        currentRun[_PLUGIN.guid .. "TriggerKeepsakeAcquireSpellDropInIntro"] = nil
+    end
+    return base(currentRun, currentRoom)
 end)
 
 modutil.mod.Path.Wrap("KeepsakeAcquireSpellDrop", function (base, args, trait)

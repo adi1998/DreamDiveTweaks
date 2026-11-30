@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 - Fix Moon Beam not giving bonus Path of Star points immediately.
+- Fix Moon Beam prioritizing Selene in the second room instead of the first.
 - Fix duplicate Styx and Ephyra biomes being broken if they repeat more than once per save load.
 
 ## [1.16.0] - 2026-11-25
