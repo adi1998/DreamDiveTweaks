@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.16.1] - 2026-11-30
+
 - Fix Moon Beam not giving bonus Path of Star points immediately.
 - Fix Moon Beam prioritizing Selene in the second room instead of the first.
 - Fix duplicate Styx and Ephyra biomes being broken if they repeat more than once per save load.
@@ -210,7 +212,8 @@
 
 - First version of the mod!
 
-[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.0...HEAD
+[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.1...HEAD
+[1.16.1]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.0...1.16.1
 [1.16.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.15.0...1.16.0
 [1.15.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.14.0...1.15.0
 [1.14.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.13.8...1.14.0
