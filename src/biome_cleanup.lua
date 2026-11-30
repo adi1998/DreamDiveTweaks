@@ -22,7 +22,9 @@ mod.BiomeCleanupData =
         {
             ["CurrentRun.CompletedStyxWings"] = 0,
             ["CurrentRun.ClosedDoors"] = {},
-            ["CurrentRun.RoomHistory"] = {}
+            ["CurrentRun.RoomHistory"] = {},
+            ["CurrentRun.ModsNikkelMHadesBiomesPersistentStore"] = "nil",
+            ["CurrentRun.ModsNikkelMHadesBiomesDHubFirstPurchaseDone"] = "nil",
         }
     },
     Tartarus =
@@ -108,6 +110,12 @@ function mod.CleanupBiomeVisit(roomSet)
         writeEntryHelper(game.CurrentRun, eraseRoomFromLookups, room, nil)
     end
     for path, value in pairs(mod.BiomeCleanupData[roomSet].PathValueMap) do
+        if value == "nil" then
+            value = nil
+        end
+        if type(value) == "table" then
+            value = game.DeepCopyTable(value)
+        end
         modutil.mod.Path.Set(path, value, game)
     end
     game.CurrentRun.BiomesReached[roomSet] = nil
