@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.17.0] - 2026-12-04
+
 - Add scaling for damage done by Nemesis, Icarus and Heracles in their encounters; effective from region 5.
 - Add missing scaling data for supporting Furies in the Vow of Rivals verison of the Fury bosses.
 - Add dream dive scaling for TyphonTail's drill mines.
@@ -216,7 +218,8 @@
 
 - First version of the mod!
 
-[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.1...HEAD
+[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.17.0...HEAD
+[1.17.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.1...1.17.0
 [1.16.1]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.0...1.16.1
 [1.16.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.15.0...1.16.0
 [1.15.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.14.0...1.15.0
