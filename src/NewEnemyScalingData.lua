@@ -277,28 +277,28 @@ local newScalingData = {
                 DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 1.0, }, },}
             },
             [5] = {
-                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 1.95, }, },}
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 3.58, }, },}
             },
             [6] = {
-                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 2.54, }, },}
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 4.65, }, },}
             },
             [7] = {
-                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 3.3, }, },}
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 6.05, }, },}
             },
             [8] = {
-                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 4.29, }, },}
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 7.87, }, },}
             },
             [9] = {
-                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 5.36, }, },}
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 9.83, }, },}
             },
             [10] = {
-                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 6.68, }, },}
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 12.28, }, },}
             },
             [11] = {
-                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 8.34, }, },}
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 15.33, }, },}
             },
             [12] = {
-                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 10.42, }, },}
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 19.15, }, },}
             },
         }
     },
