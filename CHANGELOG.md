@@ -4,6 +4,7 @@
 
 - Add scaling for damage done by Nemesis, Icarus and Heracles in their encounters; effective from region 5.
 - Add missing scaling data for supporting Furies in the Vow of Rivals verison of the Fury bosses.
+- Add dream dive scaling for TyphonTail's drill mines.
 
 ## [1.16.1] - 2026-11-30
 

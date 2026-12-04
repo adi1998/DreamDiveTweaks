@@ -383,6 +383,73 @@ local newScalingData = {
                 DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 12.52, }, },}
             },
         }
+    },
+    TyphonTailMine =
+    {
+        -- fixes the mines not respecting any damage mulitplier; similar flags are present in TyphonEgg
+        DestroyDelay = 1,
+        DeathAnimation = "Blank",
+        DreamBiomeData =
+        {
+            -- base game's TyphonMine data
+            [1] =
+            {
+                DataOverrides =
+                {
+                    OutgoingDamageModifiers =
+                    {
+                        {
+                            PlayerMultiplier = 0.4,
+                        },
+                    },
+                },
+            },
+            [2] =
+            {
+                DataOverrides =
+                {
+                    OutgoingDamageModifiers =
+                    {
+                        {
+                            PlayerMultiplier = 0.64,
+                        },
+                    },
+                },
+            },
+            [3] =
+            {
+                DataOverrides =
+                {
+                    OutgoingDamageModifiers =
+                    {
+                        {
+                            PlayerMultiplier = 1,
+                        },
+                    },
+                },
+            },
+            [4] =
+            {
+                DataOverrides =
+                {
+                    OutgoingDamageModifiers =
+                    {
+                        {
+                            PlayerMultiplier = 1,
+                        },
+                    },
+                },
+            },
+            -- TyphonMine's mod scaling data
+            [5] = { DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 1.32 }, } } },
+            [6] = { DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 1.74 }, } } },
+            [7] = { DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 2.3 }, } } },
+            [8] = { DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 3.03 }, } } },
+            [9] = { DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 4.37 }, } } },
+            [10] = { DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 5.86 }, } } },
+            [11] = { DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 7.85 }, } } },
+            [12] = { DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 10.5 }, } } },
+        },
     }
 }
 
