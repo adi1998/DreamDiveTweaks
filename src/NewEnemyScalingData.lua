@@ -260,6 +260,129 @@ local newScalingData = {
                 },
             },
         }
+    },
+
+    NPC_Nemesis_01 = {
+        DreamBiomeData = {
+            [1] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 1.0, }, },}
+            },
+            [2] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 1.0, }, },}
+            },
+            [3] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 1.0, }, },}
+            },
+            [4] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 1.0, }, },}
+            },
+            [5] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 1.95, }, },}
+            },
+            [6] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 2.54, }, },}
+            },
+            [7] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 3.3, }, },}
+            },
+            [8] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 4.29, }, },}
+            },
+            [9] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 5.36, }, },}
+            },
+            [10] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 6.68, }, },}
+            },
+            [11] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 8.34, }, },}
+            },
+            [12] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 10.42, }, },}
+            },
+        }
+    },
+
+    NPC_Heracles_01 = {
+        DreamBiomeData = {
+            [1] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, },}
+            },
+            [2] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, },}
+            },
+            [3] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, },}
+            },
+            [4] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, },}
+            },
+            [5] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 2.34, }, },}
+            },
+            [6] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 3.04, }, },}
+            },
+            [7] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 3.95, }, },}
+            },
+            [8] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 5.14, }, },}
+            },
+            [9] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 6.42, }, },}
+            },
+            [10] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 8.03, }, },}
+            },
+            [11] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 10.02, }, },}
+            },
+            [12] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 12.52, }, },}
+            },
+        }
+    },
+
+    NPC_Icarus_01 = {
+        DreamBiomeData = {
+            [1] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, },}
+            },
+            [2] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, },}
+            },
+            [3] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, },}
+            },
+            [4] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, },}
+            },
+            [5] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 2.34, }, },}
+            },
+            [6] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 3.04, }, },}
+            },
+            [7] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 3.95, }, },}
+            },
+            [8] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 5.14, }, },}
+            },
+            [9] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 6.42, }, },}
+            },
+            [10] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 8.03, }, },}
+            },
+            [11] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 10.02, }, },}
+            },
+            [12] = {
+                DataOverrides = { OutgoingDamageModifiers = { { PlayerMultiplier = 0, }, { NonPlayerMultiplier = 12.52, }, },}
+            },
+        }
     }
 }
 

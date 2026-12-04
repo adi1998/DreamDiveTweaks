@@ -322,6 +322,20 @@ local enemyScalingData =
 			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 49.94 }, DataOverrides = { HealthMultiplier = 40.16, SpeedMultiplier = 1.2 } },
 		},
 	},
+	HarpySupportUnit =
+	{
+		DreamBiomeData =
+		{
+			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.2 }, },
+			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.19 }, },
+			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.81 }, },
+			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 14.26 }, },
+			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.58 }, },
+			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.65 }, },
+			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.16 }, },
+			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 49.94 }, },
+		},
+	},
 	HydraHeadImmortal =
 	{
 		DreamBiomeData =

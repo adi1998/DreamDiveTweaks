@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Add scaling for damage done by Nemesis, Icarus and Heracles in their encounters; effective from region 5.
+- Add missing scaling data for supporting Furies in the Vow of Rivals verison of the Fury bosses.
+
 ## [1.16.1] - 2026-11-30
 
 - Fix Moon Beam not giving bonus Path of Star points immediately.
