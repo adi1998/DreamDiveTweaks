@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- Adjust scaling for ZJ bosses' health and speed for 2.0.
+- Adjust scaling for ZJ bosses' speed.
 
 ## [1.17.0] - 2026-12-04
 

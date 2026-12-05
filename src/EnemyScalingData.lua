@@ -284,42 +284,42 @@ local enemyScalingData =
 	{
 		DreamBiomeData =
 		{
-			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.2 }, DataOverrides = { HealthMultiplier = 7.54, SpeedMultiplier = 1.25 } },
-			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.19 }, DataOverrides = { HealthMultiplier = 9.8, SpeedMultiplier = 1.25 } },
-			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.81 }, DataOverrides = { HealthMultiplier = 12.74, SpeedMultiplier = 1.25 } },
-			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 14.26 }, DataOverrides = { HealthMultiplier = 16.56, SpeedMultiplier = 1.25 } },
-			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.58 }, DataOverrides = { HealthMultiplier = 20.67, SpeedMultiplier = 1.25 } },
-			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.65 }, DataOverrides = { HealthMultiplier = 25.8, SpeedMultiplier = 1.25 } },
-			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.16 }, DataOverrides = { HealthMultiplier = 32.19, SpeedMultiplier = 1.25 } },
-			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 49.94 }, DataOverrides = { HealthMultiplier = 40.16, SpeedMultiplier = 1.25 } },
+			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.2 }, DataOverrides = { HealthMultiplier = 7.54, SpeedMultiplier = 1.15 } },
+			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.19 }, DataOverrides = { HealthMultiplier = 9.8, SpeedMultiplier = 1.15 } },
+			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.81 }, DataOverrides = { HealthMultiplier = 12.74, SpeedMultiplier = 1.15 } },
+			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 14.26 }, DataOverrides = { HealthMultiplier = 16.56, SpeedMultiplier = 1.15 } },
+			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.58 }, DataOverrides = { HealthMultiplier = 20.67, SpeedMultiplier = 1.15 } },
+			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.65 }, DataOverrides = { HealthMultiplier = 25.8, SpeedMultiplier = 1.15 } },
+			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.16 }, DataOverrides = { HealthMultiplier = 32.19, SpeedMultiplier = 1.15 } },
+			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 49.94 }, DataOverrides = { HealthMultiplier = 40.16, SpeedMultiplier = 1.15 } },
 		},
 	},
 	Harpy2 =
 	{
 		DreamBiomeData =
 		{
-			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.2 }, DataOverrides = { HealthMultiplier = 7.54, SpeedMultiplier = 1.25 } },
-			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.19 }, DataOverrides = { HealthMultiplier = 9.8, SpeedMultiplier = 1.25 } },
-			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.81 }, DataOverrides = { HealthMultiplier = 12.74, SpeedMultiplier = 1.25 } },
-			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 14.26 }, DataOverrides = { HealthMultiplier = 16.56, SpeedMultiplier = 1.25 } },
-			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.58 }, DataOverrides = { HealthMultiplier = 20.67, SpeedMultiplier = 1.25 } },
-			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.65 }, DataOverrides = { HealthMultiplier = 25.8, SpeedMultiplier = 1.25 } },
-			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.16 }, DataOverrides = { HealthMultiplier = 32.19, SpeedMultiplier = 1.25 } },
-			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 49.94 }, DataOverrides = { HealthMultiplier = 40.16, SpeedMultiplier = 1.25 } },
+			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.2 }, DataOverrides = { HealthMultiplier = 7.54, SpeedMultiplier = 1.15 } },
+			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.19 }, DataOverrides = { HealthMultiplier = 9.8, SpeedMultiplier = 1.15 } },
+			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.81 }, DataOverrides = { HealthMultiplier = 12.74, SpeedMultiplier = 1.15 } },
+			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 14.26 }, DataOverrides = { HealthMultiplier = 16.56, SpeedMultiplier = 1.15 } },
+			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.58 }, DataOverrides = { HealthMultiplier = 20.67, SpeedMultiplier = 1.15 } },
+			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.65 }, DataOverrides = { HealthMultiplier = 25.8, SpeedMultiplier = 1.15 } },
+			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.16 }, DataOverrides = { HealthMultiplier = 32.19, SpeedMultiplier = 1.15 } },
+			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 49.94 }, DataOverrides = { HealthMultiplier = 40.16, SpeedMultiplier = 1.15 } },
 		},
 	},
 	Harpy3 =
 	{
 		DreamBiomeData =
 		{
-			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.2 }, DataOverrides = { HealthMultiplier = 7.54, SpeedMultiplier = 1.2 } },
-			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.19 }, DataOverrides = { HealthMultiplier = 9.8, SpeedMultiplier = 1.2 } },
-			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.81 }, DataOverrides = { HealthMultiplier = 12.74, SpeedMultiplier = 1.2 } },
-			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 14.26 }, DataOverrides = { HealthMultiplier = 16.56, SpeedMultiplier = 1.2 } },
-			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.58 }, DataOverrides = { HealthMultiplier = 20.67, SpeedMultiplier = 1.2 } },
-			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.65 }, DataOverrides = { HealthMultiplier = 25.8, SpeedMultiplier = 1.2 } },
-			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.16 }, DataOverrides = { HealthMultiplier = 32.19, SpeedMultiplier = 1.2 } },
-			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 49.94 }, DataOverrides = { HealthMultiplier = 40.16, SpeedMultiplier = 1.2 } },
+			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.2 }, DataOverrides = { HealthMultiplier = 7.54, SpeedMultiplier = 1.1 } },
+			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.19 }, DataOverrides = { HealthMultiplier = 9.8, SpeedMultiplier = 1.1 } },
+			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.81 }, DataOverrides = { HealthMultiplier = 12.74, SpeedMultiplier = 1.1 } },
+			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 14.26 }, DataOverrides = { HealthMultiplier = 16.56, SpeedMultiplier = 1.1 } },
+			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.58 }, DataOverrides = { HealthMultiplier = 20.67, SpeedMultiplier = 1.1 } },
+			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.65 }, DataOverrides = { HealthMultiplier = 25.8, SpeedMultiplier = 1.1 } },
+			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.16 }, DataOverrides = { HealthMultiplier = 32.19, SpeedMultiplier = 1.1 } },
+			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 49.94 }, DataOverrides = { HealthMultiplier = 40.16, SpeedMultiplier = 1.1 } },
 		},
 	},
 	HarpySupportUnit =
@@ -340,28 +340,28 @@ local enemyScalingData =
 	{
 		DreamBiomeData =
 		{
-			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 4.62 }, DataOverrides = { HealthMultiplier = 3.51, SpeedMultiplier = 1.25 } },
-			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.1 }, DataOverrides = { HealthMultiplier = 4.56, SpeedMultiplier = 1.25 } },
-			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.05 }, DataOverrides = { HealthMultiplier = 5.93, SpeedMultiplier = 1.25 } },
-			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.63 }, DataOverrides = { HealthMultiplier = 7.71, SpeedMultiplier = 1.25 } },
-			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 15.35 }, DataOverrides = { HealthMultiplier = 9.62, SpeedMultiplier = 1.25 } },
-			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.63 }, DataOverrides = { HealthMultiplier = 12.01, SpeedMultiplier = 1.25 } },
-			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.72 }, DataOverrides = { HealthMultiplier = 14.99, SpeedMultiplier = 1.25 } },
-			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.26 }, DataOverrides = { HealthMultiplier = 18.7, SpeedMultiplier = 1.25 } },
+			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 4.62 }, DataOverrides = { HealthMultiplier = 3.51, SpeedMultiplier = 1.2 } },
+			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.1 }, DataOverrides = { HealthMultiplier = 4.56, SpeedMultiplier = 1.2 } },
+			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.05 }, DataOverrides = { HealthMultiplier = 5.93, SpeedMultiplier = 1.2 } },
+			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.63 }, DataOverrides = { HealthMultiplier = 7.71, SpeedMultiplier = 1.2 } },
+			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 15.35 }, DataOverrides = { HealthMultiplier = 9.62, SpeedMultiplier = 1.2 } },
+			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.63 }, DataOverrides = { HealthMultiplier = 12.01, SpeedMultiplier = 1.2 } },
+			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.72 }, DataOverrides = { HealthMultiplier = 14.99, SpeedMultiplier = 1.2 } },
+			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.26 }, DataOverrides = { HealthMultiplier = 18.7, SpeedMultiplier = 1.2 } },
 		},
 	},
 	BaseHydraHead =
 	{
 		DreamBiomeData =
 		{
-			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 4.62 }, DataOverrides = { HealthMultiplier = 3.51, SpeedMultiplier = 1.25 } },
-			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.1 }, DataOverrides = { HealthMultiplier = 4.56, SpeedMultiplier = 1.25 } },
-			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.05 }, DataOverrides = { HealthMultiplier = 5.93, SpeedMultiplier = 1.25 } },
-			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.63 }, DataOverrides = { HealthMultiplier = 7.71, SpeedMultiplier = 1.25 } },
-			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 15.35 }, DataOverrides = { HealthMultiplier = 9.62, SpeedMultiplier = 1.25 } },
-			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.63 }, DataOverrides = { HealthMultiplier = 12.01, SpeedMultiplier = 1.25 } },
-			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.72 }, DataOverrides = { HealthMultiplier = 14.99, SpeedMultiplier = 1.25 } },
-			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.26 }, DataOverrides = { HealthMultiplier = 18.7, SpeedMultiplier = 1.25 } },
+			[5] = { AddOutgoingDamageModifier = { PlayerMultiplier = 4.62 }, DataOverrides = { HealthMultiplier = 3.51, SpeedMultiplier = 1.2 } },
+			[6] = { AddOutgoingDamageModifier = { PlayerMultiplier = 6.1 }, DataOverrides = { HealthMultiplier = 4.56, SpeedMultiplier = 1.2 } },
+			[7] = { AddOutgoingDamageModifier = { PlayerMultiplier = 8.05 }, DataOverrides = { HealthMultiplier = 5.93, SpeedMultiplier = 1.2 } },
+			[8] = { AddOutgoingDamageModifier = { PlayerMultiplier = 10.63 }, DataOverrides = { HealthMultiplier = 7.71, SpeedMultiplier = 1.2 } },
+			[9] = { AddOutgoingDamageModifier = { PlayerMultiplier = 15.35 }, DataOverrides = { HealthMultiplier = 9.62, SpeedMultiplier = 1.2 } },
+			[10] = { AddOutgoingDamageModifier = { PlayerMultiplier = 20.63 }, DataOverrides = { HealthMultiplier = 12.01, SpeedMultiplier = 1.2 } },
+			[11] = { AddOutgoingDamageModifier = { PlayerMultiplier = 27.72 }, DataOverrides = { HealthMultiplier = 14.99, SpeedMultiplier = 1.2 } },
+			[12] = { AddOutgoingDamageModifier = { PlayerMultiplier = 37.26 }, DataOverrides = { HealthMultiplier = 18.7, SpeedMultiplier = 1.2 } },
 		},
 	},
 	Theseus =
