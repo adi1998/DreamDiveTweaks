@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Adjust scaling for ZJ bosses' health and speed for 2.0.
+
 ## [1.17.0] - 2026-12-04
 
 - Add scaling for damage done by Nemesis, Icarus and Heracles in their encounters; effective from region 5.
