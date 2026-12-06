@@ -124,6 +124,11 @@ modutil.mod.Path.Wrap("SelectNextDreamBiome", function(base, source, args)
         end
         local nextRoomSet = table.remove(game.CurrentRun[_PLUGIN.guid .. "EndlessBiomePool"])
         game.CurrentRun.CurrentRoom.NextRoomSet = { nextRoomSet }
+        game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] = game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] or config.endless.dodge_cap
+        game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] = game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] - 0.01
+        if game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] <= 0 then
+            game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] = 0.01
+        end
         scalingCache = {}
         return
     end
@@ -251,7 +256,8 @@ game.OnAnyLoad
     function ()
         if not game.CurrentHubRoom and game.CurrentRun and game.CurrentRun[_PLUGIN.guid .. "EndlessStarted"] then
             game.CurrentRun.Cleared = nil
-            game.zerpDreamDiveTweaksEndlessDodgeMessage = "Capped to " .. config.endless.dodge_cap * 100 .. "% in Endless."
+            game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] = game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] or config.endless.dodge_cap
+            game.zerpDreamDiveTweaksEndlessDodgeMessage = "Capped to " .. game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] * 100 .. "% in Endless."
         else
             game.zerpDreamDiveTweaksEndlessDodgeMessage = ""
         end
@@ -261,17 +267,18 @@ game.OnAnyLoad
 modutil.mod.Path.Wrap("SetLifeProperty", function (base, args)
     if args.DestinationId == game.CurrentRun.Hero.ObjectId and args.Property == "DodgeChance" and game.CurrentRun[_PLUGIN.guid .. "EndlessStarted"] then
         print(args.ValueChangeType, args.Value)
+        local dodgeCap = game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] or config.endless.dodge_cap
         if args.ValueChangeType == "Add" then
             local value = args.Value
-            if totalDodge < config.endless.dodge_cap then
-                if totalDodge + args.Value > config.endless.dodge_cap then
-                    args.Value = config.endless.dodge_cap - totalDodge
+            if totalDodge < dodgeCap then
+                if totalDodge + args.Value > dodgeCap then
+                    args.Value = dodgeCap - totalDodge
                 else
 
                 end
             else
-                if totalDodge + args.Value < config.endless.dodge_cap then
-                    args.Value = (totalDodge + args.Value) - config.endless.dodge_cap
+                if totalDodge + args.Value < dodgeCap then
+                    args.Value = (totalDodge + args.Value) - dodgeCap
                 else
                     args.Value = 0
                 end
@@ -334,7 +341,7 @@ game.OnControlPressed{ "Gift",
             game.wait(0.2)
             if game.IsControlDown({ Name = "Gift" }) and game.IsControlDown({Name = "SpecialInteract"}) then
                 local notifyName = _PLUGIN.guid .. "KillReleased"
-                local threshold  = 0.9
+                local threshold  = 1.0
                 game.NotifyOnControlReleased({
                     Names   = { "Gift" },
                     Notify  = notifyName,
@@ -346,16 +353,11 @@ game.OnControlPressed{ "Gift",
                     Timeout = threshold,
                 })
                 game.waitUntil( notifyName )
-                local timedOut = game._eventTimeoutRecord and game._eventTimeoutRecord[ notifyName ]
-                if game._eventTimeoutRecord then
+                if game._eventTimeoutRecord[ notifyName ] then
                     game._eventTimeoutRecord[ notifyName ] = nil
-                end
-                if timedOut then
                     game.CurrentRun.Hero.IsDead = false
                     game.Kill(game.CurrentRun.Hero)
-                    return
                 end
-                return
             end
         end
     end

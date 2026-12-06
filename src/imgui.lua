@@ -272,7 +272,7 @@ function DrawMenu()
             config.endless.damage_gain = value / 100
         end
 
-        rom.ImGui.Text("Global dodge hard cap")
+        rom.ImGui.Text("Global dodge hard cap. This gets reduced by 1% after each region.")
 
         value, selected = rom.ImGui.SliderInt("###globaldcap", config.endless.dodge_cap * 100, 1, 100, "%d%%")
         if selected then

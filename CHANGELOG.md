@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 - Adjust scaling for ZJ bosses' speed.
+- Dodge cap reduces by 1% in endless mode after each region.
 
 ## [1.17.0] - 2026-12-04
 

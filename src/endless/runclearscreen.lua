@@ -75,6 +75,7 @@ function mod.StartEndlessRun(screen)
         game.MapState.RoomRequiredObjects[reward.ObjectId] = reward
     end
     game.CurrentRun[_PLUGIN.guid .. "EndlessStarted"] = true
+    game.CurrentRun[_PLUGIN.guid .. "EndlessDodgeCap"] = config.endless.dodge_cap + 0.01
     print("Starting endless mode.")
     game.CloseRunClearScreen(screen)
     game.CurrentRun.Cleared = nil
