@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.17.1] - 2026-12-11
+
 - Adjust scaling for ZJ bosses' speed.
 - Dodge cap reduces by 1% in endless mode after each region.
 - Fix duplicate biomes showing up more than the intended amount with certain custom orders.
@@ -222,7 +224,8 @@
 
 - First version of the mod!
 
-[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.17.0...HEAD
+[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.17.1...HEAD
+[1.17.1]: https://github.com/adi1998/DreamDiveTweaks/compare/1.17.0...1.17.1
 [1.17.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.1...1.17.0
 [1.16.1]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.0...1.16.1
 [1.16.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.15.0...1.16.0
