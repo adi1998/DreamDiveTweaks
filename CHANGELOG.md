@@ -4,6 +4,7 @@
 
 - Adjust scaling for ZJ bosses' speed.
 - Dodge cap reduces by 1% in endless mode after each region.
+- Fix duplicate biomes showing up more than the intended amount with certain custom orders.
 
 ## [1.17.0] - 2026-12-04
 

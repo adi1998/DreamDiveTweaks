@@ -669,6 +669,7 @@ mod.SelectNextDreamBiomeWrap = function (base, source, args)
     if not game.IsEmpty(game.CurrentRun[_PLUGIN.guid .. "GeneratedRoute"]) and (game.CurrentRun.EnteredBiomes or 0) == 0 then
         game.CurrentRun[_PLUGIN.guid .. "StoredFullBiomeCount"] = config.biome_count
         config.biome_count = #game.CurrentRun[_PLUGIN.guid .. "GeneratedRoute"]
+        game.CurrentRun.DreamBiomePool = game.DeepCopyTable(game.CurrentRun[_PLUGIN.guid .. "GeneratedRoute"])
     end
     local nextRoomSet = nil
     -- only run this if starting a new run or in the middle of a DreamDiveTweaks modded run
@@ -678,7 +679,7 @@ mod.SelectNextDreamBiomeWrap = function (base, source, args)
         if game.IsEmpty( game.CurrentRun.DreamBiomePool ) then
             game.CurrentRun[_PLUGIN.guid .. "GeneratedRoute"], game.CurrentRun[_PLUGIN.guid .. "UnusedBiomes"] = GenerateRoute()
             nextRoomSet = game.CurrentRun[_PLUGIN.guid .. "GeneratedRoute"][1]
-            game.CurrentRun.DreamBiomePool = game.DeepCopyTable(all_biomes)
+            game.CurrentRun.DreamBiomePool = game.DeepCopyTable(game.CurrentRun[_PLUGIN.guid .. "GeneratedRoute"])
         else
             game.CurrentRun.EnteredBiomes = game.CurrentRun.EnteredBiomes or 0
             nextRoomSet = game.CurrentRun[_PLUGIN.guid .. "GeneratedRoute"][game.CurrentRun.EnteredBiomes + 1]
@@ -688,6 +689,7 @@ mod.SelectNextDreamBiomeWrap = function (base, source, args)
 
         game.CurrentRun.CurrentRoom.NextRoomSet = { nextRoomSet }
     else
+        print("calling base SelectNextDreamBiome")
         base(source, args)
     end
 
@@ -868,4 +870,18 @@ end
 
 -- for _ = 1, 1000 do
 --     TestRouteGeneration()
+-- end
+-- if game.CurrentRun then
+--     game.CurrentRun[_PLUGIN.guid .. "GeneratedRoute"] = nil
+--     game.CurrentRun[_PLUGIN.guid .. "UnusedBiomes"] = nil
+--     game.CurrentRun[_PLUGIN.guid .. "EndlessStarted"] = nil
+--     game.CurrentRun.EnteredBiomes = 0
+--     game.CurrentRun.DreamBiomePool = {}
+--     -- local route, unused = GenerateRoute()
+--     for i = 1, 12 do
+--         game.SelectNextDreamBiome()
+--         print(game.CurrentRun.CurrentRoom.NextRoomSet[1])
+--         game.CurrentRun.EnteredBiomes = i
+--     end
+--     -- print(dump(route))
 -- end
