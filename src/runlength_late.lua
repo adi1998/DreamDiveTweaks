@@ -18,32 +18,53 @@ end)
 --#endregion
 
 --#region NPC scaling
+function NPCRarityHelper(item, range_start, range_end, rarity, rarity_fallback)
+    if game.CurrentRun.EnteredBiomes > range_start and game.CurrentRun.EnteredBiomes <= range_end then
+        if (game.TraitData[item.ItemName].RarityLevels or {})[rarity] then
+            item.Rarity = rarity
+        else
+            item.Rarity = rarity_fallback or "Heroic"
+        end
+    end
+end
+
+function mod.CirceAdvancedFamiliarSurgery(option)
+    local familiarTrait = nil
+    for _, traitData in ipairs( game.CurrentRun.Hero.Traits ) do
+        if traitData.FamiliarTrait then
+            familiarTrait = traitData
+        end
+    end
+    if not familiarTrait then
+        return
+    end
+    local multiplier = game.TraitData.DoubleFamiliarTrait.RarityLevels[option.Rarity].Multiplier
+    multiplier = multiplier + 1
+
+    local bonusStacks = game.TraitData[familiarTrait.Name].CirceBonusStacks or 0
+    local newFamiliarTrait = game.GetProcessedTraitData({ Unit = game.CurrentRun.Hero, TraitName = familiarTrait.Name, StackNum = ( familiarTrait.StackNum or 1 ) * multiplier + bonusStacks * (multiplier - 1) })
+    game.SetTraitTextData( newFamiliarTrait )
+    game._G.SessionMapState.NewFamiliarTrait = newFamiliarTrait
+
+    if familiarTrait.FamiliarLastStandHealAmount ~= nil then
+        game.SessionMapState.NewFamiliarTrait.ExtractData.TooltipLastStandAmount = multiplier
+    end
+    if game.TraitData[familiarTrait.Name] then
+        if game.TraitData[familiarTrait.Name].CirceStatLine then
+            game.SessionMapState.StatLine = game.TraitData[familiarTrait.Name].CirceStatLine
+        end
+    end
+end
 
 function mod.OpenUpgradeChoiceMenu_NPC(base, source, args)
-    if game.CurrentRun.EnteredBiomes > 4 and game.CurrentRun.EnteredBiomes <= 6 then
-        for _, item in pairs(source.UpgradeOptions) do
-            if (game.TraitData[item.ItemName].RarityLevels or {})["Heroic"] then
-                item.Rarity = "Heroic"
-            end
-		end
-    end
-    if game.CurrentRun.EnteredBiomes > 6 and game.CurrentRun.EnteredBiomes <= 10 then
-        for _, item in pairs(source.UpgradeOptions) do
-            if (game.TraitData[item.ItemName].RarityLevels or {})[_PLUGIN.guid .. "RarityBiome1"] then
-			    item.Rarity = _PLUGIN.guid .. "RarityBiome1"
-            else
-                item.Rarity = "Heroic"
-            end
-		end
-    end
-    if game.CurrentRun.EnteredBiomes > 10 then
-        for _, item in pairs(source.UpgradeOptions) do
-            if (game.TraitData[item.ItemName].RarityLevels or {})[_PLUGIN.guid .. "RarityBiome2"] then
-			    item.Rarity = _PLUGIN.guid .. "RarityBiome2"
-            else
-                item.Rarity = "Heroic"
-            end
-		end
+    for _, option in pairs(source.UpgradeOptions) do
+        NPCRarityHelper(option, 4, 6, "Heroic")
+        NPCRarityHelper(option, 6, 10, _PLUGIN.guid .. "RarityBiome1", "Heroic")
+        NPCRarityHelper(option, 10, 999, _PLUGIN.guid .. "RarityBiome2", "Heroic")
+        -- Second advanced surgery to try and get the correct statlines from across the world :3
+        if option.ItemName == "DoubleFamiliarTrait" then
+            mod.CirceAdvancedFamiliarSurgery(option)
+        end
     end
     return base(source, args)
 end

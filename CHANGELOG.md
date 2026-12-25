@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Fix Circe's Primal Psychic Connection not showing the correctly scaled values despite being properly scaled once you click it.
+
 ## [1.17.1] - 2026-12-11
 
 - Adjust scaling for ZJ bosses' speed.
