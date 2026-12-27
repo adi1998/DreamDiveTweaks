@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.18.0] - 2026-12-27
+
 - Fix Circe's Primal Psychic Connection not showing the correctly scaled values in the preview despite being properly scaled once you click it.
 - Further increase Scorch cap to 9999999.
 - Add option to increase plasma speed cap to +300% (disabled by default).
@@ -228,7 +230,8 @@
 
 - First version of the mod!
 
-[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.17.1...HEAD
+[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.18.0...HEAD
+[1.18.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.17.1...1.18.0
 [1.17.1]: https://github.com/adi1998/DreamDiveTweaks/compare/1.17.0...1.17.1
 [1.17.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.1...1.17.0
 [1.16.1]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.0...1.16.1
