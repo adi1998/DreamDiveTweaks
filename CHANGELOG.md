@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- Fix Circe's Primal Psychic Connection not showing the correctly scaled values despite being properly scaled once you click it.
+- Fix Circe's Primal Psychic Connection not showing the correctly scaled values in the preview despite being properly scaled once you click it.
 - Further increase Scorch cap to 9999999.
 
 ## [1.17.1] - 2026-12-11
