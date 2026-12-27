@@ -4,6 +4,7 @@
 
 - Fix Circe's Primal Psychic Connection not showing the correctly scaled values in the preview despite being properly scaled once you click it.
 - Further increase Scorch cap to 9999999.
+- Add option to increase plasma speed cap to +300% (disabled by default).
 
 ## [1.17.1] - 2026-12-11
 

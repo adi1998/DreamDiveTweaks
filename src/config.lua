@@ -39,6 +39,7 @@ local config = {
   increase_scorch_cap = true,
   morrigan_dmg_boost = true,
   morrigan_dmg_boost_start = 5,
+  disable_plasma_cap = false,
   late_biome_damage_ramp = 100,
   late_biome_health_ramp = 100,
   late_biome_start = 5,

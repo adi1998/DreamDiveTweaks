@@ -107,9 +107,14 @@ function DrawMenu()
             config.biome_pool.dodge_softcap = value
         end
 
-        value, checked = rom.ImGui.Checkbox("Increase Scorch cap to 9999", config.increase_scorch_cap)
+        value, checked = rom.ImGui.Checkbox("Increase Scorch cap to 9999999", config.increase_scorch_cap)
         if checked then
             config.increase_scorch_cap = value
+        end
+
+        value, checked = rom.ImGui.Checkbox("Increase plasma cap to +300%", config.disable_plasma_cap)
+        if checked then
+            config.disable_plasma_cap = value
         end
 
         value, checked = rom.ImGui.Checkbox("Allow Blood Triad to be boosted by global damage bonuses", config.morrigan_dmg_boost)

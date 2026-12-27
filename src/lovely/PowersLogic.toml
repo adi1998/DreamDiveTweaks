@@ -1,0 +1,20 @@
+[manifest]
+version = "1.0.0"
+priority = 0
+
+[[patches]]
+[patches.pattern]
+target = "PowersLogic.lua"
+pattern = '''
+	local bloodDropCap = 0.5
+'''
+position = "after"
+payload = '''
+	--#region inserted by DreamDiveTweaks to boost bloodDropCap
+	if CurrentRun.IsDreamRun and rom.mods["zerp-DreamDiveTweaks"].config.disable_plasma_cap then
+		bloodDropCap = math.min(100/(100 + 300), bloodDropCap)
+	end
+	--#endregion
+'''
+match_indent = false
+times = 1
