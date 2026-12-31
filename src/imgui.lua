@@ -117,6 +117,11 @@ function DrawMenu()
             config.disable_plasma_cap = value
         end
 
+        value, checked = rom.ImGui.Checkbox("Allow Hephaestus' blast cooldowns to go below 2 sec.", config.additional_heph_scaling)
+        if checked then
+            config.additional_heph_scaling = value
+        end
+
         value, checked = rom.ImGui.Checkbox("Allow Blood Triad to be boosted by global damage bonuses", config.morrigan_dmg_boost)
         if checked then
             config.morrigan_dmg_boost = value

@@ -1,0 +1,17 @@
+[manifest]
+version = "1.0.0"
+priority = 100
+
+[[patches]]
+[patches.pattern]
+target = "EventLogic.lua"
+pattern = '''
+if option.ItemName == "DoubleFamiliarTrait" then
+'''
+position = "at"
+payload = '''
+-- patched by DreamDiveTweaks to fix `option` nil reference
+if option and option.ItemName == "DoubleFamiliarTrait" then
+'''
+match_indent = true
+times = 1

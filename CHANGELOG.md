@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Fix crash when Circe has less than 3 options to choose from.
+- Allow Hephaestus to scale beyond 2 second cooldown. Each pom after hitting the 2 second limit will reduce the cooldown by 0.03 sec.
+
 ## [1.18.0] - 2026-12-27
 
 - Fix Circe's Primal Psychic Connection not showing the correctly scaled values in the preview despite being properly scaled once you click it.

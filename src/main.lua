@@ -139,6 +139,7 @@ local function on_ready()
     import 'dodge.lua'
     import 'scorch.lua'
     import 'morrigan.lua'
+    import 'heph_blasts.lua'
 
     import 'biomepool_ready.lua'
 
