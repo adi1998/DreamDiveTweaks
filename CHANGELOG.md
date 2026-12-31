@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.19.0] - 2026-12-31
+
 - Fix crash when Circe has less than 3 options to choose from.
 - Allow Hephaestus to scale beyond 2 second cooldown. Each pom after hitting the 2 second limit will reduce the cooldown by 0.03 sec.
 
@@ -233,7 +235,8 @@
 
 - First version of the mod!
 
-[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.18.0...HEAD
+[unreleased]: https://github.com/adi1998/DreamDiveTweaks/compare/1.19.0...HEAD
+[1.19.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.18.0...1.19.0
 [1.18.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.17.1...1.18.0
 [1.17.1]: https://github.com/adi1998/DreamDiveTweaks/compare/1.17.0...1.17.1
 [1.17.0]: https://github.com/adi1998/DreamDiveTweaks/compare/1.16.1...1.17.0
